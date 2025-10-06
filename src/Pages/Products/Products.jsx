@@ -1,7 +1,6 @@
 import React from "react";
 import useProducts from "../../Hooks/useProducts";
 import ProductCard from "../../Components/ProductCard/ProductCard";
-// import { Link } from "react-router";
 import { useState } from "react";
 
 const Products = () => {
@@ -18,7 +17,7 @@ const Products = () => {
   return (
     <div>
       <div>
-        <div className=" flex justify-between items-center py-5 ">
+        <div className=" md:flex justify-between items-center py-5 ">
           <h1 className="text-3xl font-semibold">
             All Products{" "}
             <span className="text-sm text-gray-500">

@@ -27,36 +27,42 @@ const Navbar = () => {
             tabIndex={0}
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
-            <li>
+            <li  className="hover:bg-violet-600  hover:text-white font-semibold rounded-sm border-2 border-violet-600 ">
               <NavLink to="/">Home</NavLink>
             </li>
-            <li>
+            <li  className="hover:bg-violet-600 hover:text-white font-semibold rounded-sm border-2 border-violet-600 my-2 ">
               <NavLink to="/products">Products</NavLink>
             </li>
-            <li>
+            <li  className="hover:bg-violet-600 hover:text-white font-semibold rounded-sm border-2 border-violet-600 ">
               <NavLink to="/wishlist">WishList</NavLink>
             </li>
           </ul>
         </div>
-        <Link to="/" className=" text-2xl font-bold">
+        <Link to="/" className=" text-xl md:text-2xl font-bold">
           HomeDecore
         </Link>
       </div>
 
       <div className="navbar-end">
-        <ul className="menu menu-horizontal px-1 hidden lg:flex">
-          <li>
-            <NavLink to="/">Home</NavLink>
+        <ul className="menu menu-horizontal px-1 hidden lg:flex  m-2">
+          <li className="hover:bg-violet-600   hover:text-white bg-violet-100 font-bold rounded-xl border-2 border-violet-600 ">
+            <NavLink className={({ isActive }) =>
+          isActive ? "bg-violet-600 text-base text-white" : "text-gray-700"
+        } to="/">Home</NavLink>
           </li>
-          <li>
-            <NavLink to="/products">Products</NavLink>
+          <li className="hover:bg-violet-600 hover:text-white  bg-violet-100 font-bold rounded-xl border-2 border-violet-600 mx-2">
+            <NavLink className={({ isActive }) =>
+          isActive ? "bg-violet-600 text-base text-white" : "text-gray-700"
+        } to="/products">Products</NavLink>
           </li>
-          <li>
-            <NavLink to="/wishlist">WishList</NavLink>
+          <li className="hover:bg-violet-600  hover:text-white bg-violet-100 font-bold rounded-xl border-2 border-violet-600 ">
+            <NavLink className={({ isActive }) =>
+          isActive ? "bg-violet-600 text-base text-white " : "text-gray-700"
+        } to="/wishlist">WishList</NavLink>
           </li>
         </ul>
 
-        <NavLink to='/products' className="btn btn-primary">Visit Shop</NavLink>
+        <NavLink to='/products' className="btn bg-violet-600 text-base text-white">Visit Shop</NavLink>
       </div>
     </div>
   );

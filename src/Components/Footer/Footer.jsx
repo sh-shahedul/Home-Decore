@@ -2,8 +2,9 @@ import React from 'react';
 
 const Footer = () => {
     return (
-       <footer className="footer sm:footer-horizontal bg-black text-white p-10">
-  <nav>
+       <footer className=" bg-black text-white ">
+  <div className=' footer md:flex justify-between max-w-screen-2xl mx-auto px-15 py-10'>
+    <nav>
     <h6 className="footer-title">Services</h6>
     <a className="link link-hover">Branding</a>
     <a className="link link-hover">Design</a>
@@ -55,6 +56,7 @@ const Footer = () => {
       </a>
     </div>
   </nav>
+  </div>
 </footer>
     );
 };

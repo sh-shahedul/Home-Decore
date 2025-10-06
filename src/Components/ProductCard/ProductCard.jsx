@@ -15,7 +15,7 @@ const ProductCard = ({product}) => {
     <h2 className=""> category : {category}</h2>
     <p>Price: ${price}</p>
     <div className="card-actions justify-end">
-      <Link to={`/product/${id}`} className="btn btn-primary">View Details</Link>
+      <Link to={`/product/${id}`} className="btn bg-violet-600 text-white ">View Details</Link>
     </div>
   </div>
 </div>
