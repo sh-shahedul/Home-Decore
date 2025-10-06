@@ -15,23 +15,6 @@ const ProductDetails = () => {
 
 
     const handelAddWishList = ()=>{
-
-    //  const exisitingListSTR = localStorage.getItem(('wishList'))
-    //    const exisistingList= (JSON.parse(exisitingListSTR))
-    //    console.log(exisistingList)
-    //    let updatedList =[]
-    //    if(exisistingList){
-    //     const isDuplicate = exisistingList.map(p=>p.id===product.id)
-    //     if(isDuplicate) return alert('sorry')
-    //     updatedList =[...exisistingList,product]
-    //    }else{
-    //     updatedList.push(product)
-    //    }
-     
-    //     localStorage.setItem('wishList',JSON.stringify(updatedList))
-
-
-
    const exisistingList =JSON.parse(localStorage.getItem('wishList'))
    console.log(exisistingList)
 
@@ -49,9 +32,6 @@ const ProductDetails = () => {
 
 
    localStorage.setItem('wishList',JSON.stringify(updatedList))
-
-
-      
 
     }
 
