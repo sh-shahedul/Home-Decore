@@ -21,6 +21,7 @@ import ProductDetails from '../Pages/ProductDetails/ProductDetails';
             index:true,
             path:'/',
             Component:Home,
+            loader:()=>fetch('../furnitureData.json')
         },
         {
             path:'/products',
@@ -31,7 +32,7 @@ import ProductDetails from '../Pages/ProductDetails/ProductDetails';
             Component:WishLIst,
         },
         {
-            path:'/productdetails',
+            path:'/product/:id',
             Component:ProductDetails,
         }
     ]
